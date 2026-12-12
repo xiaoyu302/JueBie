@@ -25,7 +25,7 @@
 
 ## 自动更新
 
-启动器开机会读本仓库最新的 Release：
+启动器启动时会读本仓库最新的 Release：
 
 - 优先 `https://api.github.com/repos/xiaoyu302/JueBie/releases/latest`
 - 被限流或代理挡住时，退回 `https://github.com/xiaoyu302/JueBie/releases/latest` 的跳转地址取版本号
